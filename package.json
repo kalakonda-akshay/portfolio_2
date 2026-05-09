@@ -1,0 +1,32 @@
+{
+  "name": "the-new-portfolio",
+  "version": "1.0.0",
+  "description": "Premium recruiter-level MERN stack developer portfolio for Akshay.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js",
+    "build": "node -e \"require('fs').accessSync('index.html'); console.log('Static portfolio build ready')\"",
+    "backend:install": "cd backend && npm install",
+    "backend:start": "cd backend && npm start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kalakonda-akshay/akshay_portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kalakonda-akshay/akshay_portfolio/issues"
+  },
+  "homepage": "https://github.com/kalakonda-akshay/akshay_portfolio#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.4.1",
+    "nodemailer": "^8.0.7"
+  }
+}
